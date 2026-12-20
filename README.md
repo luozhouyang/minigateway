@@ -89,7 +89,7 @@ services:
           weight: 100
 ```
 
-See the [Configuration Guide](https://minigateway.luozhouyang.com/getting-started/configuration/) for detailed options.
+See the [Configuration Guide](https://luozhouyang.com/minigateway/getting-started/configuration/) for detailed options.
 
 ## Plugins
 
@@ -105,7 +105,7 @@ Built-in plugins include:
 | `response-transformer` | Modify response headers/body           |
 | `llm-router`           | LLM provider routing and model mapping |
 
-See [Plugins Overview](https://minigateway.luozhouyang.com/plugins/overview/) for plugin development guide.
+See [Plugins Overview](https://luozhouyang.com/minigateway/plugins/overview/) for plugin development guide.
 
 ## Development
 
@@ -132,7 +132,6 @@ pnpm ready
 minigateway/
 ├── apps/
 │   ├── web/          # Web dashboard (React)
-│   ├── docs/         # Documentation site (Astro/Starlight)
 │   └── website/      # Landing page
 ├── packages/
 │   ├── core/         # Core gateway engine
@@ -143,7 +142,7 @@ minigateway/
 
 ## Documentation
 
-Full documentation is available at [minigateway.luozhouyang.com](https://minigateway.luozhouyang.com).
+Full documentation is available at [luozhouyang.com/minigateway](https://luozhouyang.com/minigateway/).
 
 ## License
 
